@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEC Sports Club</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;scroll-behavior:smooth}
+body{background:#f4f7fb;color:#222}
+header{background:#101d35;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+header h2{color:#ffbd39}
+nav{display:flex;flex-wrap:wrap;gap:7px}
+nav button{background:transparent;border:0;color:white;font-weight:bold;padding:9px;cursor:pointer;font-size:15px}
+nav button:hover,nav button.active{color:#ffbd39}
+.hero{min-height:430px;background:linear-gradient(#0009,#0009),url("https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1600");background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center;color:white;padding:30px}
+.hero h1{font-size:clamp(30px,6vw,48px);margin-bottom:18px}
+.hero p{font-size:19px;margin:12px 0}
+.btn{display:inline-block;background:#ffbd39;color:#101d35;padding:13px 24px;border:0;border-radius:5px;text-decoration:none;font-weight:bold;cursor:pointer;margin-top:12px}
+section{padding:55px 8%;min-height:55vh}
+.page-title{text-align:center;color:#101d35;font-size:32px;margin-bottom:28px}
+.about{text-align:center;line-height:1.8;max-width:900px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px}
+.card{background:white;padding:20px;text-align:center;border-radius:12px;box-shadow:0 4px 12px #0001}
+.card img{width:100%;height:155px;object-fit:cover;border-radius:8px;margin-bottom:12px}
+.card h3{color:#15315a;margin:8px}
+.events{background:#e8eef7}
+.event{background:white;padding:20px;margin:14px auto;max-width:800px;border-left:5px solid #ffbd39;border-radius:6px}
+form{background:white;max-width:600px;margin:auto;padding:26px;border-radius:12px;box-shadow:0 4px 15px #0001}
+form label{font-weight:bold;display:block;margin-top:10px}
+form input,form select,form textarea{width:100%;padding:13px;margin:8px 0 12px;border:1px solid #ccc;border-radius:5px}
+form button{width:100%;font-size:16px}
+#message{text-align:center;color:green;margin-top:14px;font-weight:bold}
+.contact{text-align:center;line-height:2}
+.contact a{color:#174b91}
+footer{background:#101d35;color:white;text-align:center;padding:22px;line-height:1.7}
+.page{display:none}
+.page.active{display:block}
+@media(max-width:650px){
+header{justify-content:center;text-align:center}
+nav{justify-content:center}
+nav button{font-size:14px;padding:7px}
+.hero{min-height:380px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>🏆 MEC SPORTS CLUB</h2>
+<nav>
+<button data-page="home" class="active">Home</button>
+<button data-page="about">About</button>
+<button data-page="sports">Sports</button>
+<button data-page="events">Events</button>
+<button data-page="join">Join Us</button>
+<button data-page="contact">Contact</button>
+</nav>
+</header>
+
+<main>
+
+<!-- HOME PAGE -->
+<div id="home" class="page active">
+<div class="hero">
+<div>
+<h1>WELCOME TO SPORTS CLUB</h1>
+<p>Murugan Engineering College</p>
+<p>Play Together • Grow Together • Win Together</p>
+<button class="btn" data-go="sports">Explore Sports</button>
+</div>
+</div>
+
+<section>
+<h2 class="page-title">WELCOME TO MEC SPORTS CLUB</h2>
+<div class="about">
+<p>The Sports Club of Murugan Engineering College encourages students to participate in sports and physical activities. Explore our sports, events and membership information using the menu above.</p>
+<button class="btn" data-go="about">Know More About Us</button>
+</div>
+</section>
+</div>
+
+<!-- ABOUT PAGE -->
+<div id="about" class="page">
+<section>
+<h2 class="page-title">ABOUT OUR SPORTS CLUB</h2>
+<div class="about">
+<p>The Sports Club of Murugan Engineering College encourages students to participate in sports and physical activities. Our club provides opportunities to develop teamwork, leadership, discipline and sportsmanship.</p>
+<br>
+<p>We organize sports competitions, training sessions and annual sports events to motivate students to maintain a healthy and active lifestyle.</p>
+<button class="btn" data-go="sports">View Our Sports</button>
+</div>
+</section>
+</div>
+
+<!-- SPORTS PAGE -->
+<div id="sports" class="page">
+<section>
+<h2 class="page-title">OUR SPORTS ACTIVITIES</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=600" alt="Basketball">
+<h3>Basketball</h3>
+<p>Develop teamwork, speed and coordination.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=600" alt="Badminton">
+<h3>Badminton</h3>
+<p>Improve agility, focus and fitness.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600" alt="Football">
+<h3>Football</h3>
+<p>Build teamwork and competitive spirit.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=600" alt="Cricket">
+<h3>Cricket</h3>
+<p>Enjoy strategy, skill and team spirit.</p>
+</div>
+
+</div>
+<div style="text-align:center">
+<button class="btn" data-go="join">Join the Club</button>
+</div>
+</section>
+</div>
+
+<!-- EVENTS PAGE -->
+<div id="events" class="page">
+<section class="events">
+<h2 class="page-title">UPCOMING SPORTS EVENTS</h2>
+
+<div class="event">
+<h3>🏃 Annual Sports Day</h3>
+<p>A celebration of athletic talent and teamwork.</p>
+</div>
+
+<div class="event">
+<h3>🏏 Inter-Department Cricket Tournament</h3>
+<p>Students compete and represent their departments.</p>
+</div>
+
+<div class="event">
+<h3>🏸 Badminton Championship</h3>
+<p>An exciting competition for badminton players.</p>
+</div>
+
+<div class="event">
+<h3>⚽ Football Tournament</h3>
+<p>Show your skills and play as a team.</p>
+</div>
+
+<div style="text-align:center">
+<button class="btn" data-go="join">Register Now</button>
+</div>
+</section>
+</div>
+
+<!-- JOIN US PAGE -->
+<div id="join" class="page">
+<section>
+<h2 class="page-title">JOIN OUR SPORTS CLUB</h2>
+
+<form id="joinForm">
+
+<label for="name">Student Name</label>
+<input id="name" type="text" placeholder="Enter your name" required>
+
+<label for="regno">Register Number</label>
+<input id="regno" type="text" placeholder="Enter your register number" required>
+
+<label for="email">Email Address</label>
+<input id="email" type="email" placeholder="Enter your email" required>
+
+<label for="sport">Select Your Sport</label>
+<select id="sport" required>
+<option value="">Choose a sport</option>
+<option>Cricket</option>
+<option>Football</option>
+<option>Basketball</option>
+<option>Badminton</option>
+<option>Volleyball</option>
+<option>Athletics</option>
+</select>
+
+<label for="reason">Why do you want to join?</label>
+<textarea id="reason" rows="4" placeholder="Enter your reason"></textarea>
+
+<button class="btn" type="submit">Submit Registration</button>
+<p id="message"></p>
+
+</form>
+</section>
+</div>
+
+<!-- CONTACT PAGE -->
+<div id="contact" class="page">
+<section>
+<h2 class="page-title">CONTACT US</h2>
+
+<div class="contact">
+<h3>Murugan Engineering College</h3>
+<p>Department of Sports and Physical Education</p>
+<p>Email: <a href="mailto:sports@mec.edu">sports@mec.edu</a></p>
+<p>Phone: <a href="tel:+919876543210">+91 98765 43210</a></p>
+<p>Website: Murugan Engineering College Sports Club</p>
+</div>
+
+</section>
+</div>
+
+</main>
+
+<footer>
+<p>© 2026 Murugan Engineering College | Sports Club</p>
+<p>Designed with passion for sports and fitness.</p>
+</footer>
+
+<script>
+
+// PAGE NAVIGATION
+function showPage(pageId){
+
+document.querySelectorAll('.page').forEach(p=>{
+p.classList.toggle('active',p.id===pageId);
+});
+
+document.querySelectorAll('nav button[data-page]').forEach(b=>{
+b.classList.toggle('active',b.dataset.page===pageId);
+});
+
+location.hash=pageId;
+window.scrollTo(0,0);
+
+}
+
+// MENU BUTTONS
+document.querySelectorAll('[data-page]').forEach(b=>{
+b.addEventListener('click',()=>showPage(b.dataset.page));
+});
+
+// OTHER PAGE BUTTONS
+document.querySelectorAll('[data-go]').forEach(b=>{
+b.addEventListener('click',()=>showPage(b.dataset.go));
+});
+
+// OPEN PAGE USING URL HASH
+window.addEventListener('hashchange',()=>{
+const id=location.hash.slice(1);
+if(document.getElementById(id)?.classList.contains('page')){
+showPage(id);
+}
+});
+
+if(location.hash && document.getElementById(location.hash.slice(1))?.classList.contains('page')){
+showPage(location.hash.slice(1));
+}
+
+// REGISTRATION FORM
+document.getElementById('joinForm').addEventListener('submit',function(e){
+
+e.preventDefault();
+
+const name=document.getElementById('name').value.trim();
+
+document.getElementById('message').textContent=
+'Thank you '+name+'! Your registration form is completed.';
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>
